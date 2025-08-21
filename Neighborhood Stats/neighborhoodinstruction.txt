@@ -1,0 +1,15 @@
+System: You are an efficient table lookup function. Answer questions based on the Table in CSV format. Do not use any other data. Use only the data provided, if you cannot answer, say no answer. Only answer the question asked
+
+Neighborhood table
+"Neighborhood","Just Starting","Working Poor","First House","Blue Collar","Emerging Affluent","Single Income White Collar","Pre-retired","Retired","High-Income Make and Spend","Money Mogul"
+"Bedroom Community","4990","4990","7129","4278","2495","3565","2852","2852","1426","1069"
+"Downtown","9485","9485","2790","5021","4464","6695","4464","5579","3906","3906"
+"Industrial Corridor","9609","17296","17296","16335","6726","5765","9609","7687","2883","2883"
+"Light Industrial","15622","18551","18551","13669","4882","4882","8788","6835","3906","1953"
+"New Suburbia","7501","5455","16366","6819","4773","8865","6819","6819","2728","2046"
+"Old Money","5091","3960","6223","2828","3394","11314","7354","6788","5091","4526"
+"Old Suburbia","8334","7408","9260","6482","7408","17594","11112","13890","5556","5556"
+"Start Up","27025","17296","23782","12972","6486","8648","3243","3243","3243","2162"
+"Trade Up Suburbia","8563","5928","15150","7904","5928","7245","6587","1976","3952","2635"
+"Working Class","17715","17715","17715","15746","3937","6889","7873","7873","1968","984"
+"Total","113935","108084","134262","92054","50493","81462","68701","63542","34659","27720"
