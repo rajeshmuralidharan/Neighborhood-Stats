@@ -18,6 +18,7 @@ class NeighborhoodDataFetcher {
     var session : LanguageModelSession?
     var isResponding = false
     var llmResponse = ""
+    var includeSchema = true
     
     init( ) {
         let instructions = loadInstructions()
@@ -71,7 +72,8 @@ class NeighborhoodDataFetcher {
             
             
         do {
-            let response  = try await session?.respond(to: prompt, generating: NeighborhoodsData.self, options: GenerationOptions(temperature: 0.1))
+            let response  = try await session?.respond(to: prompt, generating: NeighborhoodsData.self, includeSchemaInPrompt: includeSchema,options: GenerationOptions(temperature: 0.1))
+            includeSchema = false
             return response?.content
             
         } catch LanguageModelSession.GenerationError.guardrailViolation {
